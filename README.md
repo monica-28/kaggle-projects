@@ -38,7 +38,3 @@ Binary classification project aimed at predicting whether passengers were transp
 - Scikit-learn
 - Matplotlib
 - Seaborn
-
-## Author
-
-Mónica Lázaro Jongman
